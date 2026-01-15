@@ -8,7 +8,6 @@ const dotsContainer = slider.querySelector(".dots");
 let index = 0;
 let totalSlides = images.length;
 
-/* Create dots dynamically */
 images.forEach((_, i) => {
     const dot = document.createElement("span");
     dot.classList.add("dot");
@@ -32,3 +31,4 @@ nextBtn.addEventListener("click", () => showSlide(index + 1));
 prevBtn.addEventListener("click", () => showSlide(index - 1));
 
 setInterval(() => showSlide(index + 1), 3000);
+
